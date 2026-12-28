@@ -1,22 +1,13 @@
-<p align="center">
-  <img src="./assets/choflis-hologram.gif" width="100%" alt="Choflis — Luis Luque, UNSA. A neon green hologram surrounded by orbiting particles.">
-</p>
+<img src="./assets/choflis-hologram.gif" width="100%" alt="Choflis — Luis Luque, UNSA">
 
-I'm **Luis Luque**, a Systems Engineering student at **Universidad Nacional de San Agustín** in Arequipa, Peru. I build mobile apps and educational games, and I lead the game development committee at ACM UNSA.
+<picture><source media="(max-width: 1100px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="Luis Luque · Systems Engineering at UNSA, Arequipa, Peru · App developer and game development committee lead at ACM UNSA"></picture>
 
-## <img src="./assets/prompt.svg" width="26" alt=""> Selected projects
+<picture><source media="(max-width: 1100px)" srcset="./assets/projects-small.svg"><img src="./assets/projects.svg" width="100%" alt="Selected projects"></picture>
 
-| Project | What it does |
-| :--- | :--- |
-| [**Brain Rush**](https://github.com/Choflis/brain-rush) | Turns teachers’ lesson plans into AI-generated games students can play online or on paper. |
-| [**EstacionaUNSA**](https://github.com/Choflis/EstacionaUNSA) | Helps students and staff find and reserve campus parking in real time with Flutter. |
-| [**Multi-agent PIMS**](https://github.com/Choflis/sistema-multiagente) | Coordinates AI agents to review privacy controls against ISO/IEC 27701 and Peru’s Law 29733. |
+<p align="center"><a href="https://github.com/Choflis/brain-rush"><picture><source media="(max-width: 1100px)" srcset="./assets/brain-rush-small.svg"><img src="./assets/brain-rush.svg"  alt="Brain Rush — AI turns lesson plans into games for the classroom."></picture></a> <a href="https://github.com/Choflis/EstacionaUNSA"><picture><source media="(max-width: 1100px)" srcset="./assets/EstacionaUNSA-small.svg"><img src="./assets/EstacionaUNSA.svg"  alt="EstacionaUNSA — Find and reserve campus parking in real time."></picture></a> <a href="https://github.com/Choflis/sistema-multiagente"><picture><source media="(max-width: 1100px)" srcset="./assets/sistema-multiagente-small.svg"><img src="./assets/sistema-multiagente.svg"  alt="Multi-agent PIMS — AI agents review privacy controls for audits."></picture></a></p>
 
-## <img src="./assets/prompt.svg" width="26" alt=""> Tech stack
+<picture><source media="(max-width: 1100px)" srcset="./assets/tools-small.svg"><img src="./assets/tools.svg" width="100%" alt="Tech stack"></picture>
 
-**Languages** &nbsp; `Python` &nbsp; `JavaScript` &nbsp; `Java` &nbsp; `C++`  
-**Frameworks** &nbsp; `Flutter` &nbsp; `Angular`
+<picture><source media="(max-width: 1100px)" srcset="./assets/stack-small.svg"><img src="./assets/stack.svg" width="100%" alt="Python, JavaScript, Java, C++, Flutter and Angular"></picture>
 
----
-
-<sub><a href="https://github.com/Choflis?tab=repositories">Explore all repositories ↗</a></sub>
+<p align="center"><a href="https://github.com/Choflis?tab=repositories"><img src="./assets/more.svg" width="360" alt="Explore all repositories"></a></p>
